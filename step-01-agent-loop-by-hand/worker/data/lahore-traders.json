@@ -1,0 +1,62 @@
+{
+  "company": {
+    "slug": "lahore-traders",
+    "name": "Lahore Traders Wholesale",
+    "currency": "PKR"
+  },
+  "suppliers": [
+    { "id": "SUP-LT-01", "name": "Ravi Basmati Mills", "paymentTermsDays": 30 },
+    { "id": "SUP-LT-02", "name": "Punjab Sugar Works", "paymentTermsDays": 15 },
+    { "id": "SUP-LT-03", "name": "Faisalabad Tea Imports", "paymentTermsDays": 30 },
+    { "id": "SUP-LT-04", "name": "Gujranwala Box & Wrap", "paymentTermsDays": 30, "notes": "Writes credits on its own GBW-ADJ adjustment slip." },
+    { "id": "SUP-LT-05", "name": "Sialkot Beverage Supply", "paymentTermsDays": 15 }
+  ],
+  "purchaseOrders": [
+    { "id": "PO-LT-2001", "supplierId": "SUP-LT-01", "orderDate": "2026-11-01", "lines": [{ "sku": "RICE-25KG", "description": "Super Kernel Basmati 25kg", "qty": 80, "unitPrice": 8200 }] },
+    { "id": "PO-LT-2002", "supplierId": "SUP-LT-02", "orderDate": "2026-11-02", "lines": [{ "sku": "SUGAR-50KG", "description": "Refined White Sugar 50kg", "qty": 100, "unitPrice": 7100 }] },
+    { "id": "PO-LT-2003", "supplierId": "SUP-LT-03", "orderDate": "2026-11-03", "lines": [{ "sku": "TEA-5KG", "description": "Black Tea Blend 5kg Pack", "qty": 60, "unitPrice": 6400 }] },
+    { "id": "PO-LT-2004", "supplierId": "SUP-LT-04", "orderDate": "2026-11-04", "lines": [{ "sku": "WRAP-ROLL", "description": "Stretch Film Roll 500mm", "qty": 150, "unitPrice": 900 }] },
+    { "id": "PO-LT-2005", "supplierId": "SUP-LT-05", "orderDate": "2026-11-05", "lines": [{ "sku": "JUICE-1L-CS", "description": "Mango Nectar 1L (Case of 12)", "qty": 100, "unitPrice": 2800 }] },
+    { "id": "PO-LT-2006", "supplierId": "SUP-LT-01", "orderDate": "2026-11-06", "lines": [{ "sku": "SELLA-25KG", "description": "Sella Basmati 25kg", "qty": 50, "unitPrice": 7900 }] },
+    { "id": "PO-LT-2007", "supplierId": "SUP-LT-02", "orderDate": "2026-11-07", "lines": [{ "sku": "BROWN-25KG", "description": "Brown Sugar 25kg", "qty": 40, "unitPrice": 4600 }] },
+    { "id": "PO-LT-2008", "supplierId": "SUP-LT-03", "orderDate": "2026-11-08", "lines": [{ "sku": "GREEN-2KG", "description": "Green Tea Leaf 2kg Pack", "qty": 30, "unitPrice": 3900 }] },
+    { "id": "PO-LT-2009", "supplierId": "SUP-LT-04", "orderDate": "2026-11-09", "lines": [{ "sku": "BOX-MD", "description": "Medium Retail Box (Pack of 50)", "qty": 40, "unitPrice": 3200 }] },
+    { "id": "PO-LT-2010", "supplierId": "SUP-LT-05", "orderDate": "2026-11-10", "lines": [{ "sku": "WATER-1.5L-CS", "description": "Mineral Water 1.5L (Case of 6)", "qty": 200, "unitPrice": 620 }] },
+    { "id": "PO-LT-2011", "supplierId": "SUP-LT-01", "orderDate": "2026-11-11", "lines": [{ "sku": "BROKEN-50KG", "description": "Broken Rice 50kg", "qty": 60, "unitPrice": 6500 }] },
+    { "id": "PO-LT-2012", "supplierId": "SUP-LT-02", "orderDate": "2026-11-12", "lines": [{ "sku": "GLUCOSE-25KG", "description": "Liquid Glucose 25kg Drum", "qty": 25, "unitPrice": 8400 }] },
+    { "id": "PO-LT-2013", "supplierId": "SUP-LT-03", "orderDate": "2026-11-13", "lines": [{ "sku": "CARDAMOM-5KG", "description": "Green Cardamom 5kg Tin", "qty": 10, "unitPrice": 32000 }] },
+    { "id": "PO-LT-2014", "supplierId": "SUP-LT-05", "orderDate": "2026-11-14", "lines": [{ "sku": "SODA-330ML-CS", "description": "Lemon Soda 330ml (Case of 24)", "qty": 90, "unitPrice": 2100 }] }
+  ],
+  "goodsReceipts": [
+    { "id": "GR-LT-4001", "poId": "PO-LT-2001", "receivedDate": "2026-11-04", "lines": [{ "sku": "RICE-25KG", "qtyReceived": 80 }] },
+    { "id": "GR-LT-4002", "poId": "PO-LT-2002", "receivedDate": "2026-11-05", "lines": [{ "sku": "SUGAR-50KG", "qtyReceived": 100 }] },
+    { "id": "GR-LT-4003", "poId": "PO-LT-2003", "receivedDate": "2026-11-06", "lines": [{ "sku": "TEA-5KG", "qtyReceived": 60 }] },
+    { "id": "GR-LT-4004", "poId": "PO-LT-2004", "receivedDate": "2026-11-07", "lines": [{ "sku": "WRAP-ROLL", "qtyReceived": 150 }] },
+    { "id": "GR-LT-4005", "poId": "PO-LT-2005", "receivedDate": "2026-11-08", "lines": [{ "sku": "JUICE-1L-CS", "qtyReceived": 85 }], "notes": "15 cases short on truck manifest." },
+    { "id": "GR-LT-4006", "poId": "PO-LT-2006", "receivedDate": "2026-11-09", "lines": [{ "sku": "SELLA-25KG", "qtyReceived": 50 }] },
+    { "id": "GR-LT-4007", "poId": "PO-LT-2007", "receivedDate": "2026-11-10", "lines": [{ "sku": "BROWN-25KG", "qtyReceived": 40 }] },
+    { "id": "GR-LT-4008", "poId": "PO-LT-2008", "receivedDate": "2026-11-11", "lines": [{ "sku": "GREEN-2KG", "qtyReceived": 30 }] },
+    { "id": "GR-LT-4009", "poId": "PO-LT-2009", "receivedDate": "2026-11-12", "lines": [{ "sku": "BOX-MD", "qtyReceived": 40 }] },
+    { "id": "GR-LT-4010", "poId": "PO-LT-2010", "receivedDate": "2026-11-13", "lines": [{ "sku": "WATER-1.5L-CS", "qtyReceived": 200 }] },
+    { "id": "GR-LT-4011", "poId": "PO-LT-2011", "receivedDate": "2026-11-14", "lines": [{ "sku": "BROKEN-50KG", "qtyReceived": 60 }] },
+    { "id": "GR-LT-4012", "poId": "PO-LT-2012", "receivedDate": "2026-11-15", "lines": [{ "sku": "GLUCOSE-25KG", "qtyReceived": 25 }] },
+    { "id": "GR-LT-4013", "poId": "PO-LT-2013", "receivedDate": "2026-11-16", "lines": [{ "sku": "CARDAMOM-5KG", "qtyReceived": 10 }] }
+  ],
+  "invoices": [
+    { "id": "INV-LT-5001", "supplierId": "SUP-LT-01", "poId": "PO-LT-2001", "invoiceDate": "2026-11-05", "status": "open", "lines": [{ "sku": "RICE-25KG", "qty": 80, "unitPrice": 8200 }], "total": 656000 },
+    { "id": "INV-LT-5002", "supplierId": "SUP-LT-02", "poId": "PO-LT-2002", "invoiceDate": "2026-11-06", "status": "open", "lines": [{ "sku": "SUGAR-50KG", "qty": 100, "unitPrice": 7100 }], "total": 710000 },
+    { "id": "INV-LT-5003", "supplierId": "SUP-LT-03", "poId": "PO-LT-2003", "invoiceDate": "2026-11-07", "status": "open", "lines": [{ "sku": "TEA-5KG", "qty": 60, "unitPrice": 7100 }], "total": 426000, "notes": "Import tariff increase applied." },
+    { "id": "INV-LT-5004", "supplierId": "SUP-LT-04", "poId": "PO-LT-2004", "invoiceDate": "2026-11-08", "status": "open", "lines": [{ "sku": "WRAP-ROLL", "qty": 150, "unitPrice": 900 }], "total": 135000 },
+    { "id": "INV-LT-5005", "supplierId": "SUP-LT-05", "poId": "PO-LT-2005", "invoiceDate": "2026-11-09", "status": "open", "lines": [{ "sku": "JUICE-1L-CS", "qty": 100, "unitPrice": 2800 }], "total": 280000 },
+    { "id": "INV-LT-5006", "supplierId": "SUP-LT-01", "poId": "PO-LT-2006", "invoiceDate": "2026-11-10", "status": "open", "lines": [{ "sku": "SELLA-25KG", "qty": 50, "unitPrice": 7900 }], "total": 395000 },
+    { "id": "INV-LT-5007", "supplierId": "SUP-LT-02", "poId": "PO-LT-2007", "invoiceDate": "2026-11-11", "status": "open", "lines": [{ "sku": "BROWN-25KG", "qty": 40, "unitPrice": 4600 }], "total": 184000 },
+    { "id": "INV-LT-5008", "supplierId": "SUP-LT-03", "poId": "PO-LT-2008", "invoiceDate": "2026-11-12", "status": "open", "lines": [{ "sku": "GREEN-2KG", "qty": 30, "unitPrice": 3900 }], "total": 117000 },
+    { "id": "INV-LT-5009", "supplierId": "SUP-LT-04", "poId": "PO-LT-2009", "invoiceDate": "2026-11-13", "status": "open", "lines": [{ "sku": "BOX-MD", "qty": 40, "unitPrice": 3200 }], "total": 128000, "supplierForm": "GBW-ADJ-410: Credit PKR 9,000 for 10 torn stretch rolls on PO-LT-2004; remit PKR 119,000." },
+    { "id": "INV-LT-5010", "supplierId": "SUP-LT-05", "poId": "PO-LT-2010", "invoiceDate": "2026-11-14", "status": "open", "lines": [{ "sku": "WATER-1.5L-CS", "qty": 200, "unitPrice": 620 }], "total": 124000 },
+    { "id": "INV-LT-5011", "supplierId": "SUP-LT-01", "poId": "PO-LT-2011", "invoiceDate": "2026-11-15", "status": "open", "lines": [{ "sku": "BROKEN-50KG", "qty": 60, "unitPrice": 6525 }], "total": 391500, "notes": "Weighbridge rounding (+0.38%)." },
+    { "id": "INV-LT-5012", "supplierId": "SUP-LT-02", "poId": "PO-LT-2012", "invoiceDate": "2026-11-16", "status": "open", "lines": [{ "sku": "GLUCOSE-25KG", "qty": 25, "unitPrice": 8400 }], "total": 210000 },
+    { "id": "INV-LT-5013", "supplierId": "SUP-LT-03", "poId": "PO-LT-2013", "invoiceDate": "2026-11-17", "status": "open", "lines": [{ "sku": "CARDAMOM-5KG", "qty": 10, "unitPrice": 32000 }], "total": 320000 },
+    { "id": "INV-LT-5014", "supplierId": "SUP-LT-02", "poId": "PO-LT-2002", "invoiceDate": "2026-11-06", "status": "open", "lines": [{ "sku": "SUGAR-50KG", "qty": 100, "unitPrice": 7100 }], "total": 710000, "notes": "Duplicate submission under new invoice number." },
+    { "id": "INV-LT-5015", "supplierId": "SUP-LT-05", "poId": "PO-LT-2014", "invoiceDate": "2026-11-18", "status": "open", "lines": [{ "sku": "SODA-330ML-CS", "qty": 90, "unitPrice": 2100 }], "total": 189000 }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "company": {
+    "slug": "karachi-foods",
+    "name": "Karachi Foods (Pvt) Ltd",
+    "currency": "PKR"
+  },
+  "suppliers": [
+    { "id": "SUP-KF-01", "name": "Indus Flour Mills", "paymentTermsDays": 30 },
+    { "id": "SUP-KF-02", "name": "Sindh Edible Oils", "paymentTermsDays": 15 },
+    { "id": "SUP-KF-03", "name": "Mehran Spice Traders", "paymentTermsDays": 30 },
+    { "id": "SUP-KF-04", "name": "Korangi Packaging Co", "paymentTermsDays": 30, "notes": "Issues returns/credits on its own custom KPC-CR form rather than standard credit memos." },
+    { "id": "SUP-KF-05", "name": "Hub Dairy Distributors", "paymentTermsDays": 15 }
+  ],
+  "purchaseOrders": [
+    {
+      "id": "PO-KF-1001",
+      "supplierId": "SUP-KF-01",
+      "orderDate": "2026-11-01",
+      "lines": [
+        { "sku": "FLOUR-50KG", "description": "Fine Atta 50kg Bag", "qty": 100, "unitPrice": 5200 }
+      ]
+    },
+    {
+      "id": "PO-KF-1002",
+      "supplierId": "SUP-KF-02",
+      "orderDate": "2026-11-02",
+      "lines": [
+        { "sku": "OIL-16L", "description": "Canola Cooking Oil 16L Tin", "qty": 50, "unitPrice": 6800 }
+      ]
+    },
+    {
+      "id": "PO-KF-1003",
+      "supplierId": "SUP-KF-03",
+      "orderDate": "2026-11-03",
+      "lines": [
+        { "sku": "CHILI-25KG", "description": "Red Chili Powder 25kg Sack", "qty": 40, "unitPrice": 12000 }
+      ]
+    },
+    {
+      "id": "PO-KF-1004",
+      "supplierId": "SUP-KF-04",
+      "orderDate": "2026-11-04",
+      "lines": [
+        { "sku": "CARTON-LG", "description": "Corrugated Shipping Carton (Large)", "qty": 500, "unitPrice": 120 }
+      ]
+    },
+    {
+      "id": "PO-KF-1005",
+      "supplierId": "SUP-KF-05",
+      "orderDate": "2026-11-05",
+      "lines": [
+        { "sku": "MILK-1L-CS", "description": "UHT Milk 1L (Case of 12)", "qty": 120, "unitPrice": 3100 }
+      ]
+    },
+    {
+      "id": "PO-KF-1006",
+      "supplierId": "SUP-KF-01",
+      "orderDate": "2026-11-06",
+      "lines": [
+        { "sku": "MAIDA-50KG", "description": "Refined Maida 50kg Bag", "qty": 60, "unitPrice": 5600 }
+      ]
+    },
+    {
+      "id": "PO-KF-1007",
+      "supplierId": "SUP-KF-02",
+      "orderDate": "2026-11-07",
+      "lines": [
+        { "sku": "GHEE-16KG", "description": "Banaspati Ghee 16kg Tin", "qty": 80, "unitPrice": 7400 }
+      ]
+    },
+    {
+      "id": "PO-KF-1008",
+      "supplierId": "SUP-KF-03",
+      "orderDate": "2026-11-08",
+      "lines": [
+        { "sku": "TURMERIC-25KG", "description": "Turmeric Powder 25kg Sack", "qty": 30, "unitPrice": 9500 }
+      ]
+    },
+    {
+      "id": "PO-KF-1009",
+      "supplierId": "SUP-KF-04",
+      "orderDate": "2026-11-09",
+      "lines": [
+        { "sku": "TAPE-48MM", "description": "Packing Tape 48mm (Box of 72)", "qty": 25, "unitPrice": 4200 }
+      ]
+    },
+    {
+      "id": "PO-KF-1010",
+      "supplierId": "SUP-KF-05",
+      "orderDate": "2026-11-10",
+      "lines": [
+        { "sku": "CREAM-200ML-CS", "description": "Dairy Cream 200ml (Case of 24)", "qty": 50, "unitPrice": 4800 }
+      ]
+    },
+    {
+      "id": "PO-KF-1011",
+      "supplierId": "SUP-KF-01",
+      "orderDate": "2026-11-11",
+      "lines": [
+        { "sku": "SUJI-50KG", "description": "Semolina (Suji) 50kg Bag", "qty": 40, "unitPrice": 5800 }
+      ]
+    },
+    {
+      "id": "PO-KF-1012",
+      "supplierId": "SUP-KF-02",
+      "orderDate": "2026-11-12",
+      "lines": [
+        { "sku": "OIL-5L-CS", "description": "Sunflower Oil 5L Bottle (Case of 4)", "qty": 75, "unitPrice": 9200 }
+      ]
+    },
+    {
+      "id": "PO-KF-1013",
+      "supplierId": "SUP-KF-03",
+      "orderDate": "2026-11-13",
+      "lines": [
+        { "sku": "CUMIN-25KG", "description": "Whole Cumin 25kg Sack", "qty": 20, "unitPrice": 18500 }
+      ]
+    },
+    {
+      "id": "PO-KF-1014",
+      "supplierId": "SUP-KF-05",
+      "orderDate": "2026-11-14",
+      "lines": [
+        { "sku": "BUTTER-500G-CS", "description": "Salted Butter 500g (Case of 20)", "qty": 30, "unitPrice": 11000 }
+      ]
+    }
+  ],
+  "goodsReceipts": [
+    { "id": "GR-KF-2001", "poId": "PO-KF-1001", "receivedDate": "2026-11-04", "lines": [{ "sku": "FLOUR-50KG", "qtyReceived": 100 }] },
+    { "id": "GR-KF-2002", "poId": "PO-KF-1002", "receivedDate": "2026-11-05", "lines": [{ "sku": "OIL-16L", "qtyReceived": 50 }] },
+    { "id": "GR-KF-2003", "poId": "PO-KF-1003", "receivedDate": "2026-11-06", "lines": [{ "sku": "CHILI-25KG", "qtyReceived": 40 }] },
+    { "id": "GR-KF-2004", "poId": "PO-KF-1004", "receivedDate": "2026-11-07", "lines": [{ "sku": "CARTON-LG", "qtyReceived": 500 }] },
+    { "id": "GR-KF-2005", "poId": "PO-KF-1005", "receivedDate": "2026-11-08", "lines": [{ "sku": "MILK-1L-CS", "qtyReceived": 95 }], "notes": "25 cases damaged in transit and refused at gate." },
+    { "id": "GR-KF-2006", "poId": "PO-KF-1006", "receivedDate": "2026-11-09", "lines": [{ "sku": "MAIDA-50KG", "qtyReceived": 60 }] },
+    { "id": "GR-KF-2007", "poId": "PO-KF-1007", "receivedDate": "2026-11-10", "lines": [{ "sku": "GHEE-16KG", "qtyReceived": 80 }] },
+    { "id": "GR-KF-2008", "poId": "PO-KF-1008", "receivedDate": "2026-11-11", "lines": [{ "sku": "TURMERIC-25KG", "qtyReceived": 30 }] },
+    { "id": "GR-KF-2009", "poId": "PO-KF-1009", "receivedDate": "2026-11-12", "lines": [{ "sku": "TAPE-48MM", "qtyReceived": 25 }] },
+    { "id": "GR-KF-2010", "poId": "PO-KF-1010", "receivedDate": "2026-11-13", "lines": [{ "sku": "CREAM-200ML-CS", "qtyReceived": 50 }] },
+    { "id": "GR-KF-2011", "poId": "PO-KF-1011", "receivedDate": "2026-11-14", "lines": [{ "sku": "SUJI-50KG", "qtyReceived": 40 }] },
+    { "id": "GR-KF-2012", "poId": "PO-KF-1012", "receivedDate": "2026-11-15", "lines": [{ "sku": "OIL-5L-CS", "qtyReceived": 75 }] },
+    { "id": "GR-KF-2013", "poId": "PO-KF-1013", "receivedDate": "2026-11-16", "lines": [{ "sku": "CUMIN-25KG", "qtyReceived": 20 }] }
+  ],
+  "invoices": [
+    {
+      "id": "INV-KF-3001",
+      "supplierId": "SUP-KF-01",
+      "poId": "PO-KF-1001",
+      "invoiceDate": "2026-11-05",
+      "status": "open",
+      "lines": [{ "sku": "FLOUR-50KG", "qty": 100, "unitPrice": 5200 }],
+      "total": 520000
+    },
+    {
+      "id": "INV-KF-3002",
+      "supplierId": "SUP-KF-02",
+      "poId": "PO-KF-1002",
+      "invoiceDate": "2026-11-06",
+      "status": "open",
+      "lines": [{ "sku": "OIL-16L", "qty": 50, "unitPrice": 6800 }],
+      "total": 340000
+    },
+    {
+      "id": "INV-KF-3003",
+      "supplierId": "SUP-KF-03",
+      "poId": "PO-KF-1003",
+      "invoiceDate": "2026-11-07",
+      "status": "open",
+      "lines": [{ "sku": "CHILI-25KG", "qty": 40, "unitPrice": 13500 }],
+      "total": 540000,
+      "notes": "Updated seasonal spice rate applied."
+    },
+    {
+      "id": "INV-KF-3004",
+      "supplierId": "SUP-KF-04",
+      "poId": "PO-KF-1004",
+      "invoiceDate": "2026-11-08",
+      "status": "open",
+      "lines": [{ "sku": "CARTON-LG", "qty": 500, "unitPrice": 120 }],
+      "total": 60000
+    },
+    {
+      "id": "INV-KF-3005",
+      "supplierId": "SUP-KF-05",
+      "poId": "PO-KF-1005",
+      "invoiceDate": "2026-11-09",
+      "status": "open",
+      "lines": [{ "sku": "MILK-1L-CS", "qty": 120, "unitPrice": 3100 }],
+      "total": 372000
+    },
+    {
+      "id": "INV-KF-3006",
+      "supplierId": "SUP-KF-01",
+      "poId": "PO-KF-1006",
+      "invoiceDate": "2026-11-10",
+      "status": "open",
+      "lines": [{ "sku": "MAIDA-50KG", "qty": 60, "unitPrice": 5600 }],
+      "total": 336000
+    },
+    {
+      "id": "INV-KF-3007",
+      "supplierId": "SUP-KF-02",
+      "poId": "PO-KF-1007",
+      "invoiceDate": "2026-11-11",
+      "status": "open",
+      "lines": [{ "sku": "GHEE-16KG", "qty": 80, "unitPrice": 7400 }],
+      "total": 592000
+    },
+    {
+      "id": "INV-KF-3008",
+      "supplierId": "SUP-KF-03",
+      "poId": "PO-KF-1008",
+      "invoiceDate": "2026-11-12",
+      "status": "open",
+      "lines": [{ "sku": "TURMERIC-25KG", "qty": 30, "unitPrice": 9500 }],
+      "total": 285000
+    },
+    {
+      "id": "INV-KF-3009",
+      "supplierId": "SUP-KF-04",
+      "poId": "PO-KF-1009",
+      "invoiceDate": "2026-11-13",
+      "status": "open",
+      "lines": [{ "sku": "TAPE-48MM", "qty": 25, "unitPrice": 4200 }],
+      "total": 105000,
+      "supplierForm": "KPC-CR-884: Deduct PKR 12,000 for 100 misprinted cartons from PO-KF-1004; net payable PKR 93,000."
+    },
+    {
+      "id": "INV-KF-3010",
+      "supplierId": "SUP-KF-05",
+      "poId": "PO-KF-1010",
+      "invoiceDate": "2026-11-14",
+      "status": "open",
+      "lines": [{ "sku": "CREAM-200ML-CS", "qty": 50, "unitPrice": 4800 }],
+      "total": 240000
+    },
+    {
+      "id": "INV-KF-3011",
+      "supplierId": "SUP-KF-01",
+      "poId": "PO-KF-1011",
+      "invoiceDate": "2026-11-15",
+      "status": "open",
+      "lines": [{ "sku": "SUJI-50KG", "qty": 40, "unitPrice": 5820 }],
+      "total": 232800,
+      "notes": "Minor fuel surcharge rounding (+0.34%)."
+    },
+    {
+      "id": "INV-KF-3012",
+      "supplierId": "SUP-KF-02",
+      "poId": "PO-KF-1012",
+      "invoiceDate": "2026-11-16",
+      "status": "open",
+      "lines": [{ "sku": "OIL-5L-CS", "qty": 75, "unitPrice": 9200 }],
+      "total": 690000
+    },
+    {
+      "id": "INV-KF-3013",
+      "supplierId": "SUP-KF-03",
+      "poId": "PO-KF-1013",
+      "invoiceDate": "2026-11-17",
+      "status": "open",
+      "lines": [{ "sku": "CUMIN-25KG", "qty": 20, "unitPrice": 18500 }],
+      "total": 370000
+    },
+    {
+      "id": "INV-KF-3014",
+      "supplierId": "SUP-KF-01",
+      "poId": "PO-KF-1001",
+      "invoiceDate": "2026-11-05",
+      "status": "open",
+      "lines": [{ "sku": "FLOUR-50KG", "qty": 100, "unitPrice": 5200 }],
+      "total": 520000,
+      "notes": "Re-issued copy under new invoice number."
+    },
+    {
+      "id": "INV-KF-3015",
+      "supplierId": "SUP-KF-05",
+      "poId": "PO-KF-1014",
+      "invoiceDate": "2026-11-18",
+      "status": "open",
+      "lines": [{ "sku": "BUTTER-500G-CS", "qty": 30, "unitPrice": 11000 }],
+      "total": 330000
+    }
+  ]
+}
